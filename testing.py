@@ -1,11 +1,4 @@
 import spacy
-from spacy.tokens import DocBin
-from tqdm import tqdm
-import json
-import pandas as pd
-from spacy import displacy
-from pathlib import Path
-from multiprocessing import Pool
 
 if __name__=="__main__":
     nlp = spacy.load('pl_hacknationNER')

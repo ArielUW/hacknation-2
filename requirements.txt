@@ -1,0 +1,5 @@
+loguru
+huggingface_hub
+spacy
+tqdm
+sklearn
