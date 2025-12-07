@@ -9,7 +9,7 @@ def map_tokens():
         data = json.load(file)
     classes = data['classes']
     for c in classes:
-        substitutes[c]=f"{{{c.lower()}}}"
+        substitutes[c]=f"[{c.lower()}]"
     print(substitutes)
     return substitutes
 
@@ -53,4 +53,4 @@ if __name__ == "__main__":
     print(len(sys.argv))
     output = None if len(sys.argv) < 5 else sys.argv[4]
     main(sys.argv[1],sys.argv[2],sys.argv[3],output)
-    #python3 anonymizer.py content/test.txt remote pl_hacknationNER
+    #python3 anonymizer.py content/orig_final.txt remote pl_hacknationNER content/output_blahaj6c.txt

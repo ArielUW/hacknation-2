@@ -21,34 +21,34 @@ In both cases path to output file is optional. When output parameter is not prov
 ## Anonymization classes
 
 This script and the accompanying model have been created to anonymize various personal and sensitive data. Spans of text containing this information is covered with placeholders listed below (curly brackets appear in text as literal characters). Some placeholders are self-explanatory.
-* {date-of-birth}
-* {city}
-* {surname}
-* {relative}
-* {username}
-* {street}
-* {adress}
-* {bank-account}
-* {secret}: string of characters that is likely to be a password, passcode etc.
-* {sexual-orientation}
-* {name}
-* {ethnicity}
-* {phone}
-* {age}
-* {sex}
-* {credit-card-number}
-* {country}
-* {email}
-* {religion}
-* {school-name}
-* {job-title}
-* {address}
-* {pesel}
-* {date}
-* {company}
-* {health}: names of diesieses and states related to body, such as hypertension or pregnancy
-* {document-number}
-* {political-view}: words related to political views and believes, such as liberal, conservative.
+* [date-of-birth]
+* [city]
+* [surname]
+* [relative]
+* [username]
+* [street]
+* [adress]
+* [bank-account]
+* [secret]: string of characters that is likely to be a password, passcode etc.
+* [sexual-orientation]
+* [name]
+* [ethnicity]
+* [phone]
+* [age]
+* [sex]
+* [credit-card-number]
+* [country]
+* [email]
+* [religion]
+* [school-name]
+* [job-title]
+* [address]
+* [pesel]
+* [date]
+* [company]
+* [health]: names of diesieses and states related to body, such as hypertension or pregnancy
+* [document-number]
+* [political-view]: words related to political views and believes, such as liberal, conservative.
 
 Attention: those classes are recognised based on a probabilistic approach. Some data may not be properly anonymized, and some anonymizations may be false positives. Subjective and complex notions such as {health} or {political-view} are the most likely to be miscategorized. Additionally, some information may still be deductible from context even if part of the information is covered. It is also possible that some similar classes, such as {date-of-birth} and a more general {date} are likely to get mixed up.
 
